@@ -1,0 +1,13 @@
+{
+  "total_incidents": 8170,
+  "incidents_with_ground_truth_duration": 3138,
+  "date_range_start": "2023-11-09 19:24:48.154000+00:00",
+  "date_range_end": "2024-04-08 17:11:42.780000+00:00",
+  "zones_covered": 54,
+  "junctions_in_graph": 348,
+  "severe_risk_count": 24,
+  "high_risk_count": 839,
+  "moderate_risk_count": 2659,
+  "low_risk_count": 4648,
+  "top_cause": "vehicle_breakdown"
+}

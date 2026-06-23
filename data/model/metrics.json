@@ -1,0 +1,78 @@
+{
+  "n_train": 2500,
+  "n_test": 626,
+  "cv_r2_mean_log_target": 0.4717,
+  "cv_r2_std_log_target": 0.059,
+  "cv_mae_mean_log_target": 1.3836,
+  "test_r2_log_target": 0.517,
+  "test_mae_log_target": 1.3079,
+  "test_mae_minutes": 5732.17,
+  "test_rmse_minutes": 17565.29,
+  "median_pct_error": 73.9,
+  "baseline_mean_predictor_r2_log_target": -0.0002,
+  "baseline_mean_predictor_mae_log_target": 2.0431,
+  "improvement_over_baseline_mae_pct": 36.0,
+  "note": "Target is log1p(incident resolution minutes), the only genuine ground-truth label in this dataset (3,138/8,170 incidents have a recorded closed_datetime). R2 on log-duration, not on a fabricated congestion percentage. See docs/MODEL_CARD.md.",
+  "feature_importance_top12": [
+    {
+      "feature": "event_cause",
+      "importance_mean": 0.8837845419245245,
+      "importance_std": 0.012392615115488058
+    },
+    {
+      "feature": "cause_severity_prior",
+      "importance_mean": 0.5740794281886763,
+      "importance_std": 0.01692591057182989
+    },
+    {
+      "feature": "weather_temp_c",
+      "importance_mean": 0.06652565226349391,
+      "importance_std": 0.0025215962508327062
+    },
+    {
+      "feature": "weather_visibility_m",
+      "importance_mean": 0.034675019519527894,
+      "importance_std": 0.0014143151259626047
+    },
+    {
+      "feature": "weather_humidity_pct",
+      "importance_mean": 0.030894195463506996,
+      "importance_std": 0.0011782278392908378
+    },
+    {
+      "feature": "junction_betweenness",
+      "importance_mean": 0.029113805115259128,
+      "importance_std": 0.0020377442328060285
+    },
+    {
+      "feature": "weather_wind_speed_ms",
+      "importance_mean": 0.021545890012273528,
+      "importance_std": 0.0015819879431014424
+    },
+    {
+      "feature": "hour",
+      "importance_mean": 0.0213574054939335,
+      "importance_std": 0.0013929343378424842
+    },
+    {
+      "feature": "junction_degree",
+      "importance_mean": 0.020435702017056842,
+      "importance_std": 0.0011733975970760026
+    },
+    {
+      "feature": "dow",
+      "importance_mean": 0.016647440252897758,
+      "importance_std": 0.0009786460440458907
+    },
+    {
+      "feature": "corridor",
+      "importance_mean": 0.0069819776068700545,
+      "importance_std": 0.0004184747837110272
+    },
+    {
+      "feature": "event_type",
+      "importance_mean": 0.004373962915717594,
+      "importance_std": 0.00037622835550944414
+    }
+  ]
+}

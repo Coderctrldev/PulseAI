@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Node
+node_modules/
+dist/
+.vite/
+
+# Data artifacts (regenerable by running the pipeline)
+data/events_clean.csv
+data/features.csv
+data/model/*.joblib
+data/feedback/*.csv
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+
+# Env
+.env
+*.log
